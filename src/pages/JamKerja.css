@@ -148,3 +148,76 @@
   display: flex;
   gap: 1rem;
 }
+
+/* Holiday & Weekend styling */
+.calendar-cell.is-sunday, .calendar-cell.is-holiday {
+  background: rgba(239, 68, 68, 0.04);
+  border-color: rgba(239, 68, 68, 0.2);
+}
+
+.calendar-cell.is-sunday:hover, .calendar-cell.is-holiday:hover {
+  background: rgba(239, 68, 68, 0.08);
+  border-color: var(--danger);
+}
+
+.calendar-cell.is-sunday .cell-date, .calendar-cell.is-holiday .cell-date {
+  color: var(--danger);
+}
+
+.calendar-cell.is-saturday {
+  background: rgba(245, 158, 11, 0.03);
+  border-color: rgba(245, 158, 11, 0.2);
+}
+
+.calendar-cell.is-saturday:hover {
+  background: rgba(245, 158, 11, 0.07);
+  border-color: var(--warning);
+}
+
+.calendar-cell.is-saturday .cell-date {
+  color: var(--warning);
+}
+
+.holiday-name-label {
+  font-size: 0.65rem;
+  color: #EF4444;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-top: 0.15rem;
+  font-weight: 500;
+  display: block;
+}
+
+.badge-holiday {
+  background: rgba(239, 68, 68, 0.2);
+  color: #F87171;
+}
+
+.badge-saturday {
+  background: rgba(245, 158, 11, 0.2);
+  color: #FBBF24;
+}
+
+.calculation-preview {
+  margin-top: 1rem;
+  padding: 1rem;
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 8px;
+  border: 1px dashed var(--glass-border);
+}
+
+.calc-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.25rem;
+  font-size: 0.85rem;
+}
+
+.calc-row-total {
+  border-top: 1px solid var(--glass-border);
+  padding-top: 0.5rem;
+  margin-top: 0.5rem;
+  font-weight: bold;
+}
+
